@@ -2,7 +2,7 @@
 
 Hi, I'm **Sneha Bhusari** — a fresher software developer passionate about **Frontend Development** and **Backend APIs**.  
 I love building clean, responsive UIs and experimenting with modern web technologies.
-
+ 
 ---
 
 ## 🚀 Skills
