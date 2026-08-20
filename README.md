@@ -13,8 +13,7 @@ I love building clean, responsive UIs and experimenting with modern web technolo
 
 ---
 
-## 📊 Academic Highlights
-- B.Tech (Final Year Project Score: **145/150**, Grade Point: **10.00**)  
+## 📊 Academic Highlights  
 - Final Semester SGPA: **9.14**  
 - CGPA: **6.87 (First Class)**  
 
