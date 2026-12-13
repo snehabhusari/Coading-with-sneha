@@ -13,17 +13,13 @@ I love building clean, responsive UIs and experimenting with modern web technolo
 
 ---
 
-## 📊 Academic Highlights  
-- Final Semester SGPA: **9.14**  
-- CGPA: **6.87 (First Class)**  
+## 📂 Projects
+- **AI Resume Analyzer & Recruitment Dashboard** → [Live Demo](https://ai-resume-analyzer-dashboard-2.onrender.com)  
+  AI-powered ATS resume screening tool built with Python & Streamlit to parse PDFs, detect skill gaps, and visualize recruitment analytics.  
+- **Stock Market Dashboard** → [Live Demo](https://smart-stock-market-dashboard.onrender.com)  
+  Showing live stock data with charts.  
 
 ---
-
-## 📂 Project
-- **Stock Market Dashboard** → [Live Demo](https://smart-stock-market-dashboard.onrender.com)  
-   showing live stock data with charts.  
-
-
 
 ## 🌟 About Me
 - 💡 Curious learner, exploring **Backend + Frontend** step by step.  
