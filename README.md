@@ -1,33 +1,33 @@
 # 👩‍💻 Coding with Sneha
 
-Hi, I'm **Sneha Bhusari** — a Computer Science graduate passionate about **building scalable full-stack web apps, Python data dashboards, and clean user interfaces**.  
-I love turning ideas into live, practical web tools and experimenting with modern web technologies.
- 
+Hi, I'm **Sneha Bhusari** — a Computer Science & Engineering graduate (2026) passionate about **building Python web applications, interactive data dashboards, and clean user interfaces**.  
+I enjoy turning data and practical ideas into live, user-friendly software tools.
+
 ---
 
-## 🚀 Skills
-- **Frontend:** HTML, CSS, JavaScript, React.js, Next.js, TailwindCSS  
-- **Backend:** Express.js, Node.js, REST APIs  
-- **Database:** PostgreSQL, Prisma ORM  
-- **Tools:** Git, Postman, Render, Vercel  
+## 🚀 Technical Skills
+- **Languages:** Python, JavaScript (ES6+), Java (Core), C++, SQL, HTML5, CSS3
+- **Frameworks & Libraries:** Streamlit, Gradio, pandas, NumPy, Matplotlib, React.js (Hooks), Tailwind CSS, Bootstrap, Material UI
+- **Databases & Tools:** SQLite, Git, GitHub, Render, VS Code, Android Studio
+- **Core Fundamentals:** DSA, OOP, DBMS, Operating Systems, Debugging
 
 ---
 
 ## 📂 Projects
-- **AI Resume Analyzer & Recruitment Dashboard** → [Live Demo](https://ai-resume-analyzer-dashboard-2.onrender.com)  
-  AI-powered ATS resume screening tool built with Python & Streamlit to parse PDFs, detect skill gaps, and visualize recruitment analytics.  
-- **Stock Market Dashboard** → [Live Demo](https://smart-stock-market-dashboard.onrender.com)  
-  Showing live stock data with charts.  
+- **AI Resume Analyzer & Recruitment Dashboard** → [Live Demo](https://ai-resume-analyzer-dashboard-2.onrender.com) | [GitHub](https://github.com/snehabhusari/AI-Resume-Analyzer-Dashboard)  
+  Built with Python, Streamlit, SQLite, pandas, pdfminer3, and RegEx to parse PDF resumes, match 50+ skills with alias normalization, calculate ATS/JD match scores, and export JSON/CSV reports with user/admin login.
+- **Smart Stock Market Dashboard** → [Live Demo](https://smart-stock-market-dashboard.onrender.com)  
+  Built with Python, Gradio, pandas, NumPy, Matplotlib, and `yfinance` to fetch real-time and historical stock data and visualize time-series price trends.
 
 ---
 
 ## 🌟 About Me
-- 💡 Curious learner, exploring **Backend + Frontend** step by step.  
-- 🎯 Goal: Secure a software role in a startup and grow as a full-stack developer.  
-- ✨ Love posting creative WhatsApp statuses and experimenting with UI designs.  
+- 💡 Focused on **Python Development, Data Handling, and Software Engineering**.
+- 🎯 Seeking an entry-level **Python Developer** or **Software Engineer** role where I can build impactful products and grow as a developer.
+- ✨ Love sketching portraits, creating art, and experimenting with clean UI designs.
 
 ---
 
 ## 📫 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/sneha-bhusari-9aa3412b5)  
+- [LinkedIn](https://www.linkedin.com/in/sneha-bhusari-9aa3412b5)
 - [GitHub](https://github.com/snehabhusari)
