@@ -1,7 +1,7 @@
 # 👩‍💻 Coding with Sneha
 
-Hi, I'm **Sneha Bhusari** — a fresher software developer passionate about **Frontend Development** and **Backend APIs**.  
-I love building clean, responsive UIs and experimenting with modern web technologies.
+Hi, I'm **Sneha Bhusari** — a Computer Science graduate passionate about **building scalable full-stack web apps, Python data dashboards, and clean user interfaces**.  
+I love turning ideas into live, practical web tools and experimenting with modern web technologies.
  
 ---
 
@@ -29,5 +29,5 @@ I love building clean, responsive UIs and experimenting with modern web technolo
 ---
 
 ## 📫 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/snehabhusari)  
+- [LinkedIn](https://www.linkedin.com/in/sneha-bhusari-9aa3412b5)  
 - [GitHub](https://github.com/snehabhusari)
