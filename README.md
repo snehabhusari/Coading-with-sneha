@@ -1,6 +1,6 @@
 <div align="center"><!-- Animated hero banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:09090F,35:312E81,70:6D28D9,100:A78BFA&text=Sneha%20Bhusari&fontColor=FFFFFF&fontSize=58&fontAlignY=43&desc=Python%20Developer%20%7C%20Software%20Engineer&descSize=18&descAlignY=63&animation=fadeIn" alt="Sneha Bhusari animated banner"/><a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=C4B5FD&center=true&vCenter=true&repeat=true&width=760&height=55&lines=I+build+Python+web+applications+%F0%9F%90%8D;I+create+interactive+data+dashboards+%F0%9F%93%8A;I+turn+ideas+into+useful+software+%E2%9C%A8;Learning%2C+building%2C+and+improving+every+day+%F0%9F%9A%80" alt="Animated introduction"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:09090F,35:312E81,70:6D28D9,100:A78BFA&text=Sneha%20Bhusari&fontColor=FFFFFF&fontSize=58&fontAlignY=43&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20LEARN%20%E2%80%A2%20REPEAT&descSize=18&descAlignY=63&animation=fadeIn" alt="Sneha Bhusari animated banner"/><a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=C4B5FD&center=true&vCenter=true&repeat=true&width=760&height=55&lines=Welcome+to+my+coding+space+%F0%9F%91%8B;Exploring+Python+and+creative+technology+%F0%9F%90%8D;Turning+ideas+into+interactive+projects+%F0%9F%92%BB;Always+curious.+Always+creating.+%E2%9C%A8" alt="Animated introduction"/>
 </a>
 <a href="https://github.com/snehabhusari">
   <img src="https://komarev.com/ghpvc/?username=snehabhusari&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -9,10 +9,12 @@
   <img src="https://img.shields.io/github/followers/snehabhusari?style=for-the-badge&logo=github&label=FOLLOWERS&color=6D28D9" alt="GitHub followers"/>
 </a>
 <img src="https://img.shields.io/badge/GRADUATION-2026-8B5CF6?style=for-the-badge" alt="Graduation 2026"/>
-<img src="https://img.shields.io/badge/OPEN_TO-WORK-16A34A?style=for-the-badge" alt="Open to work"/>
+<img src="https://img.shields.io/badge/CREATIVE-CODING-7C3AED?style=for-the-badge" alt="Creative coding"/>
 
 
 ABOUT　•　SKILLS　•　PROJECTS　•　STATS　•　CONTACT
+</div><div align="center"><img width="88%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Animated programmer working at a computer"/>
+<sub>Exploring code • Building projects • Visualizing ideas</sub>
 </div>01   About Me
 <img align="right" width="220" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Animated developer coding"/>Hey there! I'm Sneha, a Computer Science & Engineering graduate (2026) who enjoys building practical software with Python.
 
@@ -23,21 +25,84 @@ I love the process of taking an idea, working with data, and turning it into an 
 - 🎨 Enjoy sketching, creative art, and clean UI design
 - 🎯 Seeking an entry-level Python Developer / Software Engineer role
 <br clear="right"/>02   Technology Toolbox
-<div align="center">LANGUAGES
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark" alt="Python Java C++ JavaScript HTML CSS"/>
-FRAMEWORKS & LIBRARIES
-<img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&theme=dark" alt="React Tailwind Bootstrap"/>
-<br/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square" alt="Gradio"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/>
-DATABASES & TOOLS
-<img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,androidstudio&theme=dark" alt="SQLite Git GitHub VS Code Android Studio"/></div><details>
-<summary><b>🧩 Core CS fundamentals</b> — expand</summary>
-<br/>
-DSA　OOP　DBMS　Operating Systems　SQL　Debugging
+<div align="center">💻 Programming Languages
+<table>
+<tr>
+<td align="center" width="16.6%">
+<img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python"/><br/><sub><b>Python</b></sub>
+</td>
+<td align="center" width="16.6%">
+<img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" alt="Java"/><br/><sub><b>Java</b></sub>
+</td>
+<td align="center" width="16.6%">
+<img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="48" alt="C++"/><br/><sub><b>C++</b></sub>
+</td>
+<td align="center" width="16.6%">
+<img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub>
+</td>
+<td align="center" width="16.6%">
+<img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" alt="HTML5"/><br/><sub><b>HTML5</b></sub>
+</td>
+<td align="center" width="16.6%">
+<img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" alt="CSS3"/><br/><sub><b>CSS3</b></sub>
+</td>
+</tr>
+</table>🧩 Frameworks & Libraries
+<table>
+<tr>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=streamlit&theme=dark" width="48" alt="Streamlit"/><br/><sub><b>Streamlit</b></sub>
+</td>
+<td align="center" width="20%">
+<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square" height="24" alt="Gradio"/><br/><sub><b>Gradio</b></sub>
+</td>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React"/><br/><sub><b>React.js</b></sub>
+</td>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub>
+</td>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" width="48" alt="Bootstrap"/><br/><sub><b>Bootstrap</b></sub>
+</td>
+</tr>
+</table><table>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/><br/><sub>Data analysis</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/><br/><sub>Numerical computing</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/><br/><sub>Data visualization</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI"/><br/><sub>UI components</sub>
+</td>
+</tr>
+</table>🗄️ Databases & Developer Tools
+<table>
+<tr>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=sqlite&theme=dark" width="48" alt="SQLite"/><br/><sub><b>SQLite</b></sub>
+</td>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git"/><br/><sub><b>Git</b></sub>
+</td>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"/><br/><sub><b>GitHub</b></sub>
+</td>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" alt="VS Code"/><br/><sub><b>VS Code</b></sub>
+</td>
+<td align="center" width="20%">
+<img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48" alt="Android Studio"/><br/><sub><b>Android Studio</b></sub>
+</td>
+</tr>
+</table></div><details>
+<summary><b>🧠 Core CS fundamentals</b> — expand</summary>
+<br/>DSA　OOP　DBMS　Operating Systems　SQL　Debugging
 </details>03   Featured Projects
 <div align="center">
   <h3>🤖 AI Resume Analyzer & Recruitment Dashboard</h3>
