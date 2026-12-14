@@ -1,134 +1,172 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:312E81,100:7C3AED&height=220&section=header&text=Sneha%20Bhusari&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Python%20Developer%20%7C%20Software%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Sneha Bhusari banner"/><a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=700&color=C4B5FD&center=true&vCenter=true&width=700&lines=I+build+Python+web+applications+%F0%9F%90%8D;I+turn+data+into+interactive+dashboards+%F0%9F%93%8A;I+love+clean+UI+and+useful+software+%E2%9C%A8;Always+learning.+Always+building.+%F0%9F%9A%80" alt="Animated typing introduction"/>
-</a><p>
-  <a href="https://github.com/snehabhusari"><img src="https://img.shields.io/badge/GitHub-snehabhusari-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/sneha-bhusari-9aa3412b5"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/Graduation-2026-7C3AED?style=for-the-badge" alt="Graduation 2026"/>
-  <img src="https://img.shields.io/badge/Open%20to-Opportunities-16A34A?style=for-the-badge" alt="Open to opportunities"/>
-</p>Turning practical ideas into useful, user-friendly software.
+<div align="center"><!-- Animated hero banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:09090F,35:312E81,70:6D28D9,100:A78BFA&text=Sneha%20Bhusari&fontColor=FFFFFF&fontSize=58&fontAlignY=43&desc=Python%20Developer%20%7C%20Software%20Engineer&descSize=18&descAlignY=63&animation=fadeIn" alt="Sneha Bhusari animated banner"/><a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=C4B5FD&center=true&vCenter=true&repeat=true&width=760&height=55&lines=I+build+Python+web+applications+%F0%9F%90%8D;I+create+interactive+data+dashboards+%F0%9F%93%8A;I+turn+ideas+into+useful+software+%E2%9C%A8;Learning%2C+building%2C+and+improving+every+day+%F0%9F%9A%80" alt="Animated introduction"/>
+</a>
+<a href="https://github.com/snehabhusari">
+  <img src="https://komarev.com/ghpvc/?username=snehabhusari&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views"/>
+</a>
+<a href="https://github.com/snehabhusari?tab=followers">
+  <img src="https://img.shields.io/github/followers/snehabhusari?style=for-the-badge&logo=github&label=FOLLOWERS&color=6D28D9" alt="GitHub followers"/>
+</a>
+<img src="https://img.shields.io/badge/GRADUATION-2026-8B5CF6?style=for-the-badge" alt="Graduation 2026"/>
+<img src="https://img.shields.io/badge/OPEN_TO-WORK-16A34A?style=for-the-badge" alt="Open to work"/>
 
-<a href="#-about-me">About</a> ·
-<a href="#-tech-stack">Tech Stack</a> ·
-<a href="#-featured-projects">Projects</a> ·
-<a href="#-github-dashboard">GitHub Dashboard</a> ·
-<a href="#-connect-with-me">Contact</a>
-</div>👩‍💻 About Me
-I'm a Computer Science & Engineering graduate (2026) passionate about Python development, data handling, interactive dashboards, and clean user interfaces.
-- 🔭 I enjoy building practical Python applications and data-driven tools.
-- 📊 I like transforming raw data into clear, interactive visualizations.
-- 🧩 I care about readable code, debugging, and solving real problems.
-- 🎯 Looking for an entry-level Python Developer or Software Engineer opportunity.
-- 🎨 Outside coding: portrait sketching, art, and UI design.
-🧰 Tech Stack
-<div align="center">Languages
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark" alt="Python Java C++ JavaScript HTML CSS"/>Frameworks, Libraries & Data
+
+ABOUT　•　SKILLS　•　PROJECTS　•　STATS　•　CONTACT
+</div>01   About Me
+<img align="right" width="220" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Animated developer coding"/>Hey there! I'm Sneha, a Computer Science & Engineering graduate (2026) who enjoys building practical software with Python.
+
+I love the process of taking an idea, working with data, and turning it into an application that people can actually use.
+- 🐍 Building Python applications and web tools
+- 📊 Creating interactive dashboards and visual reports
+- 🧠 Interested in problem-solving and software engineering
+- 🎨 Enjoy sketching, creative art, and clean UI design
+- 🎯 Seeking an entry-level Python Developer / Software Engineer role
+<br clear="right"/>02   Technology Toolbox
+<div align="center">LANGUAGES
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark" alt="Python Java C++ JavaScript HTML CSS"/>
+FRAMEWORKS & LIBRARIES
 <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap&theme=dark" alt="React Tailwind Bootstrap"/>
 <br/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge" alt="Gradio"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>Databases & Tools
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square" alt="Gradio"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/>
+DATABASES & TOOLS
 <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,androidstudio&theme=dark" alt="SQLite Git GitHub VS Code Android Studio"/></div><details>
-<summary><b>📚 Core computer science fundamentals</b> — click to expand</summary>- Data Structures & Algorithms (DSA)
-- Object-Oriented Programming (OOP)
-- Database Management Systems (DBMS)
-- Operating Systems
-- SQL and debugging
-</details>🚀 Featured Projects
-<div align="center">🤖 AI Resume Analyzer & Recruitment Dashboard
-<a href="https://ai-resume-analyzer-dashboard-2.onrender.com">
-  <img src="https://img.shields.io/badge/OPEN%20LIVE%20APP-8B5CF6?style=for-the-badge&logo=render&logoColor=white" alt="Open AI Resume Analyzer live app"/>
-</a>
-<a href="https://github.com/snehabhusari/AI-Resume-Analyzer-Dashboard">
-  <img src="https://img.shields.io/badge/VIEW%20SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View source on GitHub"/>
-</a></div>A recruitment tool that parses PDF resumes, identifies skills, and compares candidate profiles against job descriptions.
-Feature	What it does
-📄 PDF parsing	Extracts resume text using pdfminer3
-🎯 ATS/JD matching	Calculates job-description match scores
-🧠 Skill detection	Matches 50+ skills with alias normalization
-🔐 Authentication	Includes user and admin login
-📊 Reports	Exports analysis as JSON and CSV
+<summary><b>🧩 Core CS fundamentals</b> — expand</summary>
+<br/>
+DSA　OOP　DBMS　Operating Systems　SQL　Debugging
+</details>03   Featured Projects
+<div align="center">
+  <h3>🤖 AI Resume Analyzer & Recruitment Dashboard</h3>
+  <a href="https://ai-resume-analyzer-dashboard-2.onrender.com">
+    <img src="https://img.shields.io/badge/▶%20LAUNCH%20LIVE%20DEMO-8B5CF6?style=for-the-badge" alt="Launch live demo"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/snehabhusari/AI-Resume-Analyzer-Dashboard">
+    <img src="https://img.shields.io/badge/⌘%20VIEW%20SOURCE-242938?style=for-the-badge&logo=github" alt="View source code"/>
+  </a>
+</div>A Python-powered recruitment tool that reads PDF resumes, identifies candidate skills, and compares them with job descriptions.
 
+<table>
+<tr>
+<td width="50%" valign="top">WHAT IT CAN DO
+- 📄 Extract text from PDF resumes
+- 🎯 Calculate ATS / job-description match scores
+- 🧠 Detect 50+ skills with alias normalization
+- 🔐 Provide user and admin login
+- 📊 Show recruitment insights
+- 📥 Export JSON and CSV reports
+</td>
+<td width="50%" valign="top">BUILT WITH
 
-Built with: Python · Streamlit · SQLite · pandas · pdfminer3 · RegEx
-<details>
-<summary><b>🧩 Explore the application flow</b></summary>```mermaid
+Python Streamlit SQLite
+
+pandas pdfminer3 RegEx
+
+PROJECT LINKS
+
+🌐 Live application
+
+💻 GitHub repository
+</td>
+</tr>
+</table><details>
+<summary><b>⚙️ See how the resume analyzer works</b></summary>
+<br/>```mermaid
 flowchart TD
-    A["📄 Upload Resume PDF"] --> B["Text Extraction"]
-    B --> C["Skill Detection & Normalization"]
-    D["📝 Job Description"] --> E["Requirement Extraction"]
-    C --> F["ATS / Match Score"]
+    A["📄 Upload Resume PDF"] --> B["Extract Resume Text"]
+    B --> C["Detect & Normalize Skills"]
+    D["📝 Enter Job Description"] --> E["Extract Required Skills"]
+    C --> F["🎯 Calculate Match Score"]
     E --> F
     F --> G["📊 Recruitment Dashboard"]
-    G --> H["📥 JSON / CSV Export"]
-    style A fill:#312E81,color:#fff
-    style F fill:#6D28D9,color:#fff
-    style G fill:#4C1D95,color:#fff
+    G --> H["📥 Export JSON / CSV"]
+    style A fill:#312E81,color:#fff,stroke:#A78BFA
+    style F fill:#6D28D9,color:#fff,stroke:#C4B5FD
+    style G fill:#4C1D95,color:#fff,stroke:#A78BFA
 ```
-</details><div align="center">📈 Smart Stock Market Dashboard
-<a href="https://smart-stock-market-dashboard.onrender.com">
-  <img src="https://img.shields.io/badge/OPEN%20LIVE%20APP-8B5CF6?style=for-the-badge&logo=render&logoColor=white" alt="Open Smart Stock Market Dashboard"/>
-</a></div>An interactive dashboard for exploring current and historical stock market data through charts and time-series visualizations.
-Feature	What it does
-📡 Market data	Fetches stock data using yfinance
-📅 Historical trends	Explores price movement over time
-📉 Visual analytics	Displays charts using Matplotlib
-🖱️ Interactive UI	Provides an interactive Gradio interface
+</details><div align="center">
+  <h3>📈 Smart Stock Market Dashboard</h3>
+  <a href="https://smart-stock-market-dashboard.onrender.com">
+    <img src="https://img.shields.io/badge/▶%20LAUNCH%20LIVE%20DEMO-8B5CF6?style=for-the-badge" alt="Launch stock dashboard"/>
+  </a>
+</div>An interactive dashboard to explore stock market data and understand price movements through visual charts.
 
+<table>
+<tr>
+<td width="50%" valign="top">HIGHLIGHTS
+- 📡 Fetches stock data with yfinance
+- 📅 Explores historical market prices
+- 📉 Visualizes time-series trends
+- 🖱️ Interactive Gradio interface
+</td>
+<td width="50%" valign="top">BUILT WITH
 
-Built with: Python · Gradio · pandas · NumPy · Matplotlib · yfinance
-<details>
-<summary><b>🧩 Explore the data flow</b></summary>```mermaid
+Python Gradio pandas
+
+NumPy Matplotlib yfinance
+
+PROJECT LINK
+
+🌐 Open live dashboard
+</td>
+</tr>
+</table><details>
+<summary><b>⚙️ See the stock dashboard data flow</b></summary>
+<br/>```mermaid
 flowchart LR
-    A["🔎 Select Stock"] --> B["yfinance Data"]
-    B --> C["pandas / NumPy"]
-    C --> D["📊 Matplotlib Charts"]
-    D --> E["Gradio Dashboard"]
-    style A fill:#312E81,color:#fff
-    style D fill:#6D28D9,color:#fff
-    style E fill:#4C1D95,color:#fff
+    A["🔎 Choose Stock"] --> B["yfinance API"]
+    B --> C["pandas + NumPy"]
+    C --> D["📊 Matplotlib"]
+    D --> E["Interactive Gradio UI"]
+    style A fill:#312E81,color:#fff,stroke:#A78BFA
+    style D fill:#6D28D9,color:#fff,stroke:#C4B5FD
+    style E fill:#4C1D95,color:#fff,stroke:#A78BFA
 ```
-</details>📊 GitHub Dashboard
+</details>04   GitHub at a Glance
 <div align="center"><a href="https://github.com/snehabhusari">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=snehabhusari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=E5E7EB&rank_icon=github" alt="Sneha's GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=snehabhusari&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4B5FD&icon_color=A78BFA&text_color=E5E7EB&rank_icon=github" alt="GitHub profile statistics"/>
 </a>
 <a href="https://github.com/snehabhusari">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehabhusari&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=E5E7EB" alt="Most used programming languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snehabhusari&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4B5FD&text_color=E5E7EB" alt="Most used languages"/>
 </a>
-<img width="70%" src="https://streak-stats.demolab.com?user=snehabhusari&hide_border=true&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak"/>
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=snehabhusari&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/></div>🐍 Contribution Snake
+
+
+<img width="75%" src="https://streak-stats.demolab.com?user=snehabhusari&hide_border=true&background=0D1117&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=E5E7EB&dates=9CA3AF" alt="GitHub contribution streak"/>
+
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=snehabhusari&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/></div>🐍 Contribution animation
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/snehabhusari/snehabhusari/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/snehabhusari/snehabhusari/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/snehabhusari/snehabhusari/output/github-contribution-grid-snake.svg"/>
-  </picture>
-</div>🧭 My Developer Journey
+  <img src="https://raw.githubusercontent.com/snehabhusari/snehabhusari/output/github-contribution-grid-snake-dark.svg" width="98%" alt="Animated contribution snake"/>
+</div>05   My Developer Roadmap
 ```mermaid
 flowchart TD
-    A["💡 Computer Science Foundations"] --> B["🐍 Python & Programming"]
-    B --> C["🗄️ Databases & Data Handling"]
-    C --> D["📊 Interactive Dashboards"]
-    D --> E["🚀 Real-world Projects"]
-    E --> F["💼 Growing as a Software Engineer"]
-    style A fill:#1E1B4B,color:#fff
-    style D fill:#5B21B6,color:#fff
-    style F fill:#7C3AED,color:#fff
+    A["🎓 Computer Science Graduate"] --> B["🐍 Python Development"]
+    B --> C["🗄️ SQL & Data Handling"]
+    C --> D["📊 Interactive Applications"]
+    D --> E["🚀 Build & Improve Projects"]
+    E --> F["💼 Software Engineering Career"]
+    style A fill:#1E1B4B,color:#fff,stroke:#A78BFA
+    style D fill:#5B21B6,color:#fff,stroke:#C4B5FD
+    style F fill:#7C3AED,color:#fff,stroke:#fff
 ```
-🎨 Beyond the Code
-<div align="center">✏️ Portrait Sketching	🎨 Creative Art	✨ UI Design
-Observing details	Exploring ideas	Making interfaces clear
+06   A Little Beyond Code
+<div align="center">✏️ Portrait sketching	🎨 Creative art	✨ UI design
+Capturing details	Exploring creativity	Making things clear
 
 
-</div>🤝 Connect With Me
+</div>07   Let's Connect
 <div align="center"><a href="https://www.linkedin.com/in/sneha-bhusari-9aa3412b5">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-LET'S%20CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/snehabhusari">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-EXPLORE%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 
-✨ Code · Create · Learn · Repeat 🚀
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:0B1020&height=110&section=footer" width="100%" alt="Purple footer"/></div>
+Have an opportunity or an interesting project? Let's talk!
+CODE · CREATE · LEARN · REPEAT 💜
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:312E81,100:7C3AED&height=120&section=footer" alt="Animated footer"/></div>
